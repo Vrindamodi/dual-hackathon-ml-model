@@ -88,13 +88,6 @@ Dataset link:https://falcon.duality.ai/secure/documentation/duality-hackathon-in
 Owned by Team Elite
 
 ## Contact
-Team Elite - orgpiyush858@gmail.com
+Team Elite - vrindamodi21@gmail.com
 ```
 
-### Next Steps:
-1. Create a new file named `README.md` in your project root
-2. Copy the above content into it
-3. Update the placeholders (marked with `[]`) with your specific information
-4. Add any additional sections specific to your project
-
-Would you like me to help you create the `requirements.txt` file as well?
