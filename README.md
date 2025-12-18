@@ -1,5 +1,3 @@
-Here's a comprehensive README.md for your project. You can copy this content into a new file named `README.md` in your project root:
-
 ```markdown
 # Offroad Semantic Segmentation with Attention U-Net
 
@@ -22,7 +20,7 @@ This project implements an Attention U-Net model for semantic segmentation of of
 ### Setup
 ```bash
 # Clone the repository
-git clone https://github.com/piyush080205/dual-hackathon-ml-model.git
+git clone https://github.com/Vrindamodi/dual-hackathon-ml-model.git
 cd dual-hackathon-ml-model
 
 # Create and activate virtual environment (optional but recommended)
